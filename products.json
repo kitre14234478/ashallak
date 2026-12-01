@@ -187,5 +187,14 @@
     "type": "image",
     "category": "custom",
     "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796165425141_zoiuj.jpeg"
+  },
+  {
+    "id": "22",
+    "seq": 22,
+    "name": "رياضه",
+    "price": "15$",
+    "type": "image",
+    "category": "custom",
+    "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796165446211_r9vs7.jpeg"
   }
 ]
