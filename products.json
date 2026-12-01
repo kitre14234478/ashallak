@@ -70,5 +70,14 @@
     "type": "video",
     "category": "custom",
     "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796083586631_y2dn2.mov"
+  },
+  {
+    "id": "9",
+    "seq": 9,
+    "name": "انمي",
+    "price": "15$",
+    "type": "image",
+    "category": "custom",
+    "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796083648761_e3jdw.jpeg"
   }
 ]
