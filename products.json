@@ -196,5 +196,14 @@
     "type": "image",
     "category": "custom",
     "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796165446211_r9vs7.jpeg"
+  },
+  {
+    "id": "23",
+    "seq": 23,
+    "name": "انمي",
+    "price": "15$",
+    "type": "image",
+    "category": "custom",
+    "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796165472393_7m462.jpeg"
   }
 ]
