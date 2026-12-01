@@ -61,5 +61,14 @@
     "type": "video",
     "category": "custom",
     "url": "https://vt.tiktok.com/ZSsmmQm4K/"
+  },
+  {
+    "id": "8",
+    "seq": 8,
+    "name": "مميز",
+    "price": "15$",
+    "type": "video",
+    "category": "custom",
+    "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796083586631_y2dn2.mov"
   }
 ]
