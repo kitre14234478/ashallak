@@ -259,5 +259,14 @@
     "type": "image",
     "category": "custom",
     "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796331903420_dk6h8.jpeg"
+  },
+  {
+    "id": "30",
+    "seq": 30,
+    "name": "مميز",
+    "price": "15$",
+    "type": "image",
+    "category": "custom",
+    "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796331944629_4te3h.jpeg"
   }
 ]
