@@ -214,5 +214,14 @@
     "type": "image",
     "category": "custom",
     "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796331221299_ks86t.jpeg"
+  },
+  {
+    "id": "25",
+    "seq": 25,
+    "name": "كابلز",
+    "price": "30$",
+    "type": "image",
+    "category": "custom",
+    "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1796331503234_tle20.jpeg"
   }
 ]
