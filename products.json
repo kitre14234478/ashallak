@@ -520,5 +520,14 @@
     "type": "image",
     "category": "classic",
     "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1798499580634_ibzna.jpeg"
+  },
+  {
+    "id": "59",
+    "seq": 59,
+    "name": "رياضه",
+    "price": "",
+    "type": "image",
+    "category": "custom",
+    "url": "https://raw.githubusercontent.com/kitre14234478/ashallak/main/media/1798499599188_06aio.jpeg"
   }
 ]
